@@ -1,0 +1,20 @@
+.toast {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  padding: 12px 14px;
+  background: var(--card);
+  border: 2px solid var(--primary);
+  border-radius: 0;
+  color: var(--text);
+  transform: translateX(120%);
+  transition: 0.25s;
+  z-index: 99999;
+  max-width: 280px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.toast.show {
+  transform: translateX(0);
+}

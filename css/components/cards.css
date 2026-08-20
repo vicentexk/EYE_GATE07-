@@ -1,0 +1,54 @@
+.card,
+.login-card,
+.form-card,
+.stat-card,
+.activity-section,
+.user-card,
+.aluno-item,
+.grafico-card {
+  background: var(--card);
+  border: 2px solid var(--border-soft);
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.activity-section,
+.grafico-card,
+.form-card {
+  padding: 22px;
+  margin-bottom: 16px;
+  transition: border-color 0.2s;
+}
+
+.activity-section:hover,
+.grafico-card:hover {
+  border-color: var(--border);
+}
+
+.activity-section h2,
+.grafico-card h2 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--soft);
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--border);
+  font-weight: 700;
+}
+
+.user-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 8px;
+  transition: border-color 0.2s, transform 0.15s;
+}
+
+.user-card:hover {
+  border-color: var(--primary);
+  transform: translateX(2px);
+}

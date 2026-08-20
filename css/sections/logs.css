@@ -1,0 +1,42 @@
+.logs-list,
+#logsContainer,
+#registrosList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.log-item,
+.registro-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--card);
+  border: 2px solid var(--border-soft);
+  border-left: 3px solid var(--primary);
+  animation: fadeUp 0.35s ease both;
+  transition: border-color 0.2s, transform 0.15s;
+}
+
+.log-item:hover,
+.registro-item:hover {
+  border-color: var(--border);
+  transform: translateX(3px);
+}
+
+.log-item:nth-child(even) {
+  border-left-color: var(--teal);
+}
+
+.log-item strong {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.log-item span,
+.registro-item span {
+  color: var(--soft);
+  font-size: 12px;
+}

@@ -1,0 +1,46 @@
+@media (max-width: 900px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    border-right: none;
+    border-bottom: 2px solid var(--border);
+  }
+
+  .menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 8px;
+  }
+
+  .menu-item {
+    border-left: none;
+    border-bottom: 3px solid transparent;
+  }
+
+  .menu-item.active,
+  .menu-item:hover {
+    border-left: none;
+  }
+
+  .menu-item.active {
+    border-bottom-color: #1A1810;
+  }
+
+  .dashboard-content {
+    padding: 16px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

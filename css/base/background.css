@@ -1,0 +1,12 @@
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background: #1E2A28;
+}
+
+/* remove glows e grid “de IA” */
+.glow,
+.grid {
+  display: none !important;
+}

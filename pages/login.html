@@ -1,0 +1,42 @@
+<!-- ========================= -->
+<!-- LOGIN -->
+<!-- ========================= -->
+<section id="loginPage" class="page">
+
+  <main class="login-container">
+
+    <div class="login-card anim-fade-up">
+
+      <div class="login-logo">
+        <div class="eye-logo">👁</div>
+        <h1>EYE GATE</h1>
+        <p>Entre para acessar o painel escolar</p>
+      </div>
+
+      <form id="loginForm">
+        <div class="input-group">
+          <label>E-mail</label>
+          <input type="email" id="email" placeholder="Digite seu e-mail" required />
+        </div>
+        <div class="input-group">
+          <label>Senha</label>
+          <input type="password" id="senha" placeholder="Digite sua senha" required />
+        </div>
+        <button type="submit" class="login-btn">Entrar</button>
+      </form>
+
+      <div class="register-link">
+        <p>Não possui conta? <a href="#" onclick="abrirPagina('registroPage'); return false;">Criar conta</a></p>
+      </div>
+      <div class="register-link" style="margin-top:10px;">
+        <a href="#" onclick="abrirPagina('adminLoginPage'); return false;">Entrar como ADM</a>
+      </div>
+      <div class="register-link" style="margin-top:14px;">
+        <a href="#" onclick="abrirPagina('welcomePage'); return false;">← Página inicial</a>
+      </div>
+
+    </div>
+
+  </main>
+
+</section>

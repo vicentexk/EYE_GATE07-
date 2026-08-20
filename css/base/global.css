@@ -1,0 +1,26 @@
+i[data-lucide] {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--teal-deep);
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+  letter-spacing: 0;
+  font-weight: 700;
+}

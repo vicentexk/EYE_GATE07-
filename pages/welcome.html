@@ -1,0 +1,189 @@
+<!-- ========================= -->
+<!-- TELA INICIAL (seções por botão) -->
+<!-- ========================= -->
+<section id="welcomePage" class="page active-page">
+
+  <div class="welcome-page">
+
+    <header class="welcome-nav">
+      <div class="welcome-brand">
+        <span class="welcome-logo-mark">👁</span>
+        <strong>EYE GATE</strong>
+      </div>
+      <nav class="welcome-nav-links" id="welcomeTabs">
+        <button type="button" class="welcome-tab active" data-tab="inicio" onclick="mostrarAbaWelcome('inicio')">Início</button>
+        <button type="button" class="welcome-tab" data-tab="como-usar" onclick="mostrarAbaWelcome('como-usar')">Como usar</button>
+        <button type="button" class="welcome-tab" data-tab="pontos-fortes" onclick="mostrarAbaWelcome('pontos-fortes')">Pontos fortes</button>
+        <button type="button" class="welcome-tab" data-tab="suporte" onclick="mostrarAbaWelcome('suporte')">Suporte</button>
+        <button type="button" class="welcome-nav-link" onclick="abrirPagina('loginPage')">Entrar</button>
+      </nav>
+    </header>
+
+    <!-- ABA INÍCIO -->
+    <div class="welcome-tab-panel active" id="tab-inicio">
+      <main class="welcome-main">
+        <div class="welcome-copy anim-fade-up">
+          <p class="welcome-eyebrow">Controle de acesso escolar</p>
+          <h1>
+            Saiba quem entra<br>
+            <span>na sua escola.</span>
+          </h1>
+          <p class="welcome-lead">
+            O EYE GATE identifica alunos na entrada e registra cada acesso.
+            Assim a escola ganha mais segurança: só quem está autorizado
+            passa, e tudo fica registrado de forma clara.
+          </p>
+          <div class="welcome-actions">
+            <button type="button" class="cta-btn" onclick="abrirPagina('loginPage')">Começar a usar</button>
+            <button type="button" class="cta-btn cta-btn-secondary" onclick="abrirPagina('registroPage')">Criar conta gratuita</button>
+          </div>
+          <ul class="welcome-points">
+            <li>Identificação na porta — facial ou tag na mesma catraca</li>
+            <li>Registro de quem entrou e quem saiu</li>
+            <li>Mais controle e segurança para a comunidade escolar</li>
+          </ul>
+        </div>
+        <div class="welcome-panel anim-fade-up anim-delay-1">
+          <div class="welcome-panel-card">
+            <div class="welcome-panel-header">
+              <span class="dot"></span>
+              <span>Como protege a entrada</span>
+            </div>
+            <div class="welcome-panel-body">
+              <div class="welcome-step">
+                <span class="num">1</span>
+                <div>
+                  <strong>Pessoa se aproxima</strong>
+                  <p>Câmera ou tag na catraca</p>
+                </div>
+              </div>
+              <div class="welcome-step">
+                <span class="num">2</span>
+                <div>
+                  <strong>Sistema confere a identidade</strong>
+                  <p>Só libera quem está cadastrado</p>
+                </div>
+              </div>
+              <div class="welcome-step">
+                <span class="num">3</span>
+                <div>
+                  <strong>Acesso registrado</strong>
+                  <p>Histórico de entrada e saída guardado</p>
+                </div>
+              </div>
+            </div>
+            <div class="welcome-panel-footer">Feito para escola · Protótipo educacional</div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- ABA COMO USAR -->
+    <div class="welcome-tab-panel" id="tab-como-usar">
+      <div class="welcome-section-inner anim-fade-up">
+        <h2>Como usar</h2>
+        <p class="welcome-section-lead">Do zero até o primeiro registro, em poucos passos.</p>
+        <div class="welcome-grid">
+          <div class="welcome-box anim-fade-up anim-delay-1">
+            <span class="welcome-box-num">01</span>
+            <h3>Crie sua conta</h3>
+            <p>Entre em “Criar conta” ou use um login já existente. Administradores acessam pelo painel ADM.</p>
+          </div>
+          <div class="welcome-box anim-fade-up anim-delay-2">
+            <span class="welcome-box-num">02</span>
+            <h3>Cadastre os alunos</h3>
+            <p>No menu Cadastro, registre nome e faces (ou só a tag). O cadastro facial não é obrigatório.</p>
+          </div>
+          <div class="welcome-box anim-fade-up anim-delay-3">
+            <span class="welcome-box-num">03</span>
+            <h3>Abra o Monitor</h3>
+            <p>Na porta, use a câmera para reconhecer o aluno ou a tag na mesma catraca.</p>
+          </div>
+          <div class="welcome-box anim-fade-up anim-delay-4">
+            <span class="welcome-box-num">04</span>
+            <h3>Acompanhe os registros</h3>
+            <p>Veja entradas e saídas no Dashboard e em Registros. Exporte quando precisar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABA PONTOS FORTES -->
+    <div class="welcome-tab-panel" id="tab-pontos-fortes">
+      <div class="welcome-section-inner anim-fade-up">
+        <h2>Pontos fortes</h2>
+        <p class="welcome-section-lead">Por que o EYE GATE faz sentido na escola.</p>
+        <div class="welcome-grid">
+          <div class="welcome-box">
+            <h3>Segurança na entrada</h3>
+            <p>Só quem está cadastrado é identificado e registrado. A escola sabe quem entrou.</p>
+          </div>
+          <div class="welcome-box">
+            <h3>Facial ou tag</h3>
+            <p>Quem não quiser biometria usa tag (cartão ou pulseira) na mesma catraca.</p>
+          </div>
+          <div class="welcome-box">
+            <h3>Histórico claro</h3>
+            <p>Logs de entrada e saída, gráficos e relatórios para gestão e conferência.</p>
+          </div>
+          <div class="welcome-box">
+            <h3>Pensado para LGPD</h3>
+            <p>Cadastro facial opcional, consentimento e uso só para controle de acesso escolar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABA SUPORTE -->
+    <div class="welcome-tab-panel" id="tab-suporte">
+      <div class="welcome-section-inner anim-fade-up">
+        <h2>Suporte</h2>
+        <p class="welcome-section-lead">Precisa de ajuda? Fale com a equipe pelo WhatsApp ou e-mail.</p>
+        <div class="support-contacts">
+          <a class="support-contact" href="https://wa.me/5541988181009" target="_blank" rel="noopener">
+            <span class="support-contact-label">WhatsApp</span>
+            <span class="support-contact-value">+55 41 98818-1009</span>
+          </a>
+          <a class="support-contact" href="mailto:vi2812009@gmail.com">
+            <span class="support-contact-label">E-mail</span>
+            <span class="support-contact-value">vi2812009@gmail.com</span>
+          </a>
+        </div>
+        <div class="support-box">
+          <h3>Mensagens prontas</h3>
+          <div class="support-ready">
+            <button type="button" class="support-ready-btn" onclick="enviarSuportePronto('Olá! Preciso de ajuda para fazer login no EYE GATE.')">Problema no login</button>
+            <button type="button" class="support-ready-btn" onclick="enviarSuportePronto('Olá! O reconhecimento facial não está funcionando corretamente.')">Reconhecimento facial</button>
+            <button type="button" class="support-ready-btn" onclick="enviarSuportePronto('Olá! Preciso de ajuda para cadastrar alunos no EYE GATE.')">Cadastro de alunos</button>
+            <button type="button" class="support-ready-btn" onclick="enviarSuportePronto('Olá! Quero saber mais sobre o EYE GATE e como usar na escola.')">Dúvida geral</button>
+          </div>
+          <h3 style="margin-top:20px;">Descreva o erro ou a dúvida</h3>
+          <textarea id="supportMessage" class="support-textarea" rows="4" placeholder="Escreva aqui o que aconteceu ou o que precisa..."></textarea>
+          <div class="support-actions">
+            <button type="button" class="cta-btn" onclick="enviarSuporteWhatsApp()">Enviar no WhatsApp</button>
+            <button type="button" class="cta-btn cta-btn-secondary" onclick="enviarSuporteEmail()">Enviar por e-mail</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="welcome-credits">
+      <div class="welcome-credits-inner">
+        <div class="welcome-credits-brand">
+          <strong>EYE GATE</strong>
+          <span>Projeto escolar · Controle de acesso</span>
+        </div>
+        <div class="welcome-credits-team">
+          <p class="welcome-credits-label">Equipe EYE GATE</p>
+          <p class="welcome-credits-names">Gian · Julio · Mozer · Raul · Richard · Vicente</p>
+        </div>
+        <div class="welcome-credits-legal">
+          <p>Todos os direitos reservados à Equipe EYE GATE.</p>
+          <p>Protótipo educacional. Uso de dados conforme a LGPD.</p>
+          <p>© 2026 EYE GATE</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</section>

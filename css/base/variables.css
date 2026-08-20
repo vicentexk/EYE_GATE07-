@@ -1,0 +1,38 @@
+/* =========================================================
+   Paleta pastel — amarelo/laranja + azul-esverdeado + vermelho pastel
+========================================================= */
+
+:root {
+  /* fundos */
+  --bg: #1E2A28;
+  --bg-2: #243330;
+
+  /* cards */
+  --card: #2A3A37;
+  --card-2: #314542;
+
+  /* textos */
+  --text: #F5F0E6;
+  --soft: #C5C9B8;
+
+  /* destaques (prioridade amarelo/laranja pastel) */
+  --primary: #E8B84A;
+  --primary2: #E8955C;
+  --amber: #F0D48A;
+
+  /* azul-esverdeado pastel */
+  --teal: #5A9A9E;
+  --teal-deep: #3D7A7E;
+
+  /* vermelho pastel */
+  --coral: #E07A6E;
+  --coral-soft: #E8A099;
+
+  --danger: #E07A6E;
+  --border: rgba(232, 184, 74, 0.28);
+  --border-soft: rgba(245, 240, 230, 0.12);
+
+  /* quadrado — quase sem arredondamento */
+  --radius: 2px;
+  --shadow: none;
+}
